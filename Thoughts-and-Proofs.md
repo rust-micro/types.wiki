@@ -1,0 +1,1 @@
+Here we will collect the thoughts and proofs for our types and their distributed designs.
