@@ -1,3 +1,4 @@
-- [Thoughts and proofs](Thoughts-and-Proofs)
-- TLA+
-  - [RedisMutex](RedisMutex)
+* [Home](Home)
+* [Thoughts and proofs](Thoughts-and-Proofs)
+* TLA+
+  * [RedisMutex](RedisMutex)
